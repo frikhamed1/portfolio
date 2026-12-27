@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <title>Contact - Mohamed Frikha</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- En-tête du site -->
+    <header>
+        <h1>Site Web Personnel de Mohamed Frikha</h1>
+        <p>Élève Ingénieur en 1ère année Génie Informatique</p>
+    </header>
+
+    <!-- Menu de navigation principal -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="stages.html">Stages</a></li>
+            <li><a href="manifestations.html">Manifestations</a></li>
+            <li><a href="matieres.html">Matières & TP</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quizz.html">Quizz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage IIT</a></li>
+        </ul>
+    </nav>
+
+    <!-- Zone principale -->
+    <section style="max-width: 800px; margin: 30px auto; padding: 20px; background-color: #ffffff; border-radius: 8px;">
+        <article>
+            <h2>Me Contacter</h2>
+            <p>N'hésitez pas à me laisser un message ou une opportunité de stage via ce formulaire de contact :</p>
+
+            <form action="mailto:mohamed.frikha@iit.ens.tn" method="post" enctype="text/plain">
+                
+                <!-- Bloc Coordonnées (Chapitre 2) -->
+                <fieldset style="margin-bottom: 20px; border: 1px solid #0055a5; border-radius: 5px; padding: 15px;">
+                    <legend style="color: #003366; font-weight: bold;">Vos Coordonnées</legend>
+                    
+                    <p>
+                        <label for="nom">Nom & Prénom :</label><br />
+                        <input type="text" name="nom" id="nom" placeholder="Ex : Ahmed Ben Ali" required style="width: 95%; padding: 8px; margin-top: 5px;" />
+                    </p>
+                    
+                    <p>
+                        <label for="email">Adresse Électronique (Email) :</label><br />
+                        <input type="email" name="email" id="email" placeholder="Ex : nom@domaine.tn" required style="width: 95%; padding: 8px; margin-top: 5px;" />
+                    </p>
+                    
+                    <p>
+                        <label for="tel">Numéro de Téléphone (8 chiffres) :</label><br />
+                        <!-- Attribut pattern conforme au Chapitre 2 (contrôle à 8 chiffres) -->
+                        <input type="tel" name="tel" id="tel" pattern="[1-9]{8}" title="Veuillez saisir un numéro de téléphone à 8 chiffres" placeholder="Ex : 98123456" style="width: 95%; padding: 8px; margin-top: 5px;" />
+                    </p>
+
+                </fieldset>
+
+                <!-- Bloc Message / Commentaire Multiligne (Chapitre 2) -->
+                <fieldset style="margin-bottom: 20px; border: 1px solid #0055a5; border-radius: 5px; padding: 15px;">
+                    <legend style="color: #003366; font-weight: bold;">Votre Message ou Commentaire</legend>
+                    
+                    <p>
+                        <label for="message">Questions ou commentaires :</label><br />
+                        <textarea name="message" id="message" rows="6" cols="50" placeholder="Saisissez votre message ici..." required style="width: 95%; padding: 8px; margin-top: 5px;"></textarea>
+                    </p>
+
+                </fieldset>
+
+                <!-- Boutons d'action (Chapitre 2) -->
+                <p style="text-align: center;">
+                    <input type="submit" value="Envoyer le message" style="background-color: #0055a5; color: #ffffff; padding: 10px 20px; border: none; border-radius: 4px; font-weight: bold; cursor: pointer; margin-right: 10px;" />
+                    <input type="reset" value="Effacer" style="background-color: #777777; color: #ffffff; padding: 10px 20px; border: none; border-radius: 4px; font-weight: bold; cursor: pointer;" />
+                </p>
+
+            </form>
+        </article>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>Copyright 2026 - Réalisé par Mohamed Frikha - Tous droits réservés</p>
+        <p><a href="mailto:mohamed.frikha@iit.ens.tn">Me contacter par email</a></p>
+    </footer>
+
+</body>
+</html>

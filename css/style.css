@@ -1,0 +1,111 @@
+/* =========================================================
+   STYLE GENERAL DE LA PAGE
+   ========================================================= */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================================================
+   EN-TETE (HEADER)
+   ========================================================= */
+header {
+    background-color: #003366; /* Bleu foncé */
+    color: #ffffff;            /* Texte blanc */
+    text-align: center;
+    padding: 20px 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header p {
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+/* =========================================================
+   MENU DE NAVIGATION (NAV - OPTION 1 FLOAT)
+   ========================================================= */
+nav {
+    background-color: #0055a5; /* Couleur de fond du menu */
+    overflow: hidden;          /* Force nav à englober les éléments en float: left */
+}
+
+nav ul {
+    list-style: none; /* Supprime les puces noires */
+    margin: 0;
+    padding: 10px 20px;
+    overflow: hidden;  /* Englobe les éléments flottants */
+}
+
+nav li {
+    float: left;       /* Aligne les éléments du menu horizontalement à gauche */
+    margin: 5px 8px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none; /* Enlève le soulignement */
+    font-weight: bold;
+    padding: 8px 12px;
+}
+
+/* Effet au survol de la souris (Pseudo-classe :hover) */
+nav a:hover {
+    background-color: #003366;
+    border-radius: 4px;
+}
+
+/* =========================================================
+   CONTENU PRINCIPAL (SECTION ET ARTICLE)
+   ========================================================= */
+section {
+    max-width: 900px;
+    margin: 30px auto; /* Centre le bloc principal horizontalement */
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px; /* Coins arrondis */
+}
+
+article h2 {
+    color: #003366;
+    border-bottom: 2px solid #0055a5;
+    padding-bottom: 5px;
+}
+
+article p {
+    line-height: 1.6; /* Améliore l'espacement des lignes */
+    font-size: 16px;
+}
+
+article a {
+    color: #0055a5;
+    font-weight: bold;
+}
+
+/* =========================================================
+   PIED DE PAGE (FOOTER)
+   ========================================================= */
+footer {
+    background-color: #003366;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #ffcc00; /* Jaune pour le lien email */
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

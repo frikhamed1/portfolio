@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <title>Matières & TP - Mohamed Frikha</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- En-tête du site -->
+    <header>
+        <h1>Site Web Personnel de Mohamed Frikha</h1>
+        <p>Élève Ingénieur en 1ère année Génie Informatique</p>
+    </header>
+
+    <!-- Menu de navigation principal -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="stages.html">Stages</a></li>
+            <li><a href="manifestations.html">Manifestations</a></li>
+            <li><a href="matieres.html">Matières & TP</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quizz.html">Quizz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage IIT</a></li>
+        </ul>
+    </nav>
+
+    <!-- Zone principale (Article à gauche + Aside à droite) -->
+    <section style="overflow: hidden; max-width: 950px; margin: 30px auto; padding: 20px; background-color: #ffffff; border-radius: 8px;">
+        
+        <!-- Contenu principal (partie gauche) -->
+        <article style="width: 67%; float: left;">
+            <h2>Matières Étudiées, Travaux Pratiques & Projets</h2>
+            <p>Voici l'organisation de mes matières par modules d'enseignement et le détail des projets pratiques réalisés :</p>
+
+            <!-- Tableau récapitulatif des matières par modules avec ROWSPAN -->
+            <h3 style="color: #003366; margin-top: 20px;">1. Tableau Synoptique des Modules</h3>
+            <table border="1" style="border-collapse: collapse; width: 100%; margin-top: 10px; text-align: left;">
+                <thead>
+                    <tr style="background-color: #0055a5; color: #ffffff;">
+                        <th style="padding: 8px;">Module</th>
+                        <th style="padding: 8px;">Matières</th>
+                        <th style="padding: 8px;">Applications Pratiques / Stages</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px;"><strong>Réseaux & Télécoms</strong></td>
+                        <td style="padding: 8px;">TCP/IP, VoIP, Réseaux Sans Fil, Réseaux Mobiles, QoS, Virtualisation</td>
+                        <td style="padding: 8px;">Appliqué au stage <a href="stages.html#stage-tt">Tunisie Telecom</a></td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px;"><strong>Développement & Logiciel</strong></td>
+                        <td style="padding: 8px;">Développement Web & Mobile, Programmation Java Avancée, Langage C, IoT & Big Data</td>
+                        <!-- Fusion de 2 lignes avec rowspan="2" pour englober Développement et IA -->
+                        <td rowspan="2" style="padding: 8px; vertical-align: middle;">Appliqué au stage <a href="stages.html#soretras">SORETRAS (Flutter & IA)</a></td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px;"><strong>Intelligence Artificielle</strong></td>
+                        <td style="padding: 8px;">IA & Machine Learning, Conception & Traitement du Signal</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px;"><strong>Sécurité Informatique</strong></td>
+                        <td style="padding: 8px;">Fondements de Sécurité, Cybersécurité</td>
+                        <td style="padding: 8px;">Formations & Ateliers <a href="manifestations.html">GAME Tunisia / Securinets</a></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- DÉTAILS DES TP & PROJETS -->
+            <h3 style="color: #003366; margin-top: 30px; border-bottom: 2px solid #0055a5; padding-bottom: 5px;">
+                2. Détail des Travaux Pratiques (TP)
+            </h3>
+
+            <!-- TP 1 : Réseaux sans fil -->
+            <h4 style="color: #0055a5; margin-bottom: 5px;">A. TP Réseaux Sans Fil : Configuration d'un Point d'Accès AP & Clients</h4>
+            <p><strong>Objectifs et réalisations du TP :</strong></p>
+            <ul>
+                <li><strong>Configuration du Point d'Accès D-Link DAP-2360 :</strong> Modification des identifiants par défaut, définition du mode AP, personnalisation du SSID et activation du serveur DHCP.</li>
+                <li><strong>Configuration des clients sans fil :</strong> Activation des cartes Wi-Fi, connexion au réseau configuré et tests de connectivité via la commande <code>ping</code>.</li>
+                <li><strong>Sécurisation du réseau :</strong> Implémentation du chiffrement <strong>WPA2</strong> et mise en place d'un <strong>filtrage par adresses MAC</strong> pour restreindre les accès.</li>
+            </ul>
+
+            <!-- TP 2 : TCP/IP -->
+            <h4 style="color: #0055a5; margin-bottom: 5px; margin-top: 20px;">B. TP TCP/IP : Commutation, LAN & VLANs avec Cisco Packet Tracer</h4>
+            <p><strong>Objectifs et réalisations du TP :</strong></p>
+            <ul>
+                <li><strong>Construction d'un réseau LAN :</strong> Câblage physique (câbles droits et croisés), interconnexion d'équipements via switchs et partage de ressources.</li>
+                <li><strong>Administration de Switch Cisco :</strong> Prise en main de l'outil <strong>Cisco Packet Tracer</strong> et manipulation de la ligne de commande des commutateurs.</li>
+                <li><strong>Configuration avancée (VLANs) :</strong> Segmentation logique du réseau local, mise en œuvre de VLANs pour optimiser la sécurité et le trafic réseau.</li>
+            </ul>
+
+            <!-- PROJET IA -->
+            <h3 style="color: #003366; margin-top: 30px; border-bottom: 2px solid #0055a5; padding-bottom: 5px;">
+                3. Projet Académique en IA & Machine Learning
+            </h3>
+            <h4 style="color: #0055a5; margin-bottom: 5px;">Projet : Prédiction du prix des maisons à Boston (Boston Housing)</h4>
+            <p><strong>Description du projet :</strong></p>
+            <ul>
+                <li>Analyse exploratoire et nettoyage d'un jeu de données immobilier (dataset Boston).</li>
+                <li>Entraînement et évaluation de modèles de régression pour la prédiction de valeurs foncières.</li>
+                <li>Évaluation des performances des modèles à l'aide de métriques statistiques de précision.</li>
+            </ul>
+        </article>
+
+        <!-- Bloc latéral Aside (partie droite) : Plan d'étude -->
+        <aside style="width: 28%; float: right; background-color: #eef5fc; padding: 15px; border-left: 4px solid #0055a5; border-radius: 6px;">
+            <h3 style="margin-top: 0; color: #003366; border-bottom: 1px solid #0055a5; padding-bottom: 5px;">Plan d'Études Officiel</h3>
+            <p style="font-size: 13px; line-height: 1.4;">
+                Pour consulter l'ensemble du programme académique détaillé de la Licence TIC à l'ENET'COM Sfax :
+            </p>
+            <p style="text-align: center; margin-top: 15px;">
+                <a href="https://enetcom.rnu.tn/userfiles/files/Plan-Etudes/LTIC_2021.pdf" target="_blank" style="background-color: #0055a5; color: #ffffff; padding: 8px 12px; text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: bold; display: inline-block;">
+                    Télécharger le Plan d'Études LTIC (PDF)
+                </a>
+            </p>
+        </aside>
+
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>Copyright 2026 - Réalisé par Mohamed Frikha - Tous droits réservés</p>
+        <p><a href="mailto:mohamed.frikha@iit.ens.tn">Me contacter par email</a></p>
+    </footer>
+
+</body>
+</html>

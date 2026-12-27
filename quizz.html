@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <title>Quizz Compétences - Mohamed Frikha</title>
+    <link rel="stylesheet" href="css/style.css" />
+    
+    <!-- Inscription du fichier JS externe conforme au Chapitre 4 -->
+    <script src="js/quizz.js"></script>
+</head>
+<body>
+
+    <!-- En-tête du site -->
+    <header>
+        <h1>Site Web Personnel de Mohamed Frikha</h1>
+        <p>Élève Ingénieur en 1ère année Génie Informatique</p>
+    </header>
+
+    <!-- Menu de navigation principal -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="stages.html">Stages</a></li>
+            <li><a href="manifestations.html">Manifestations</a></li>
+            <li><a href="matieres.html">Matières & TP</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quizz.html">Quizz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage IIT</a></li>
+        </ul>
+    </nav>
+
+    <!-- Zone principale -->
+    <section style="max-width: 900px; margin: 30px auto; padding: 20px; background-color: #ffffff; border-radius: 8px;">
+        <article>
+            <h2>Quizz d'Évaluation des Compétences Techniques</h2>
+            <p>Testez vos connaissances sur les technologies clés maîtrisées par Mohamed Frikha et découvrez votre score de correspondance :</p>
+
+            <form name="quizzForm">
+                
+                <!-- Q1 -->
+                <fieldset style="margin-bottom: 15px; border: 1px solid #0055a5; border-radius: 5px;">
+                    <legend style="color: #003366; font-weight: bold;">Question 1 : Développement Mobile</legend>
+                    <p>Quel framework multiplateforme développé par Google permet de concevoir des applications mobiles à partir d'un seul code source ?</p>
+                    <input type="radio" name="q1" value="Flutter" id="q1a" /> <label for="q1a">Flutter</label><br />
+                    <input type="radio" name="q1" value="Xamarin" id="q1b" /> <label for="q1b">Xamarin</label><br />
+                    <input type="radio" name="q1" value="Ionic" id="q1c" /> <label for="q1c">Ionic</label>
+                </fieldset>
+
+                <!-- Q2 -->
+                <fieldset style="margin-bottom: 15px; border: 1px solid #0055a5; border-radius: 5px;">
+                    <legend style="color: #003366; font-weight: bold;">Question 2 : Backend Python</legend>
+                    <p>Quel framework Python moderne est réputé pour sa haute vélocité dans la création d'APIs REST ?</p>
+                    <input type="radio" name="q2" value="Django" id="q2a" /> <label for="q2a">Django</label><br />
+                    <input type="radio" name="q2" value="FastAPI" id="q2b" /> <label for="q2b">FastAPI</label><br />
+                    <input type="radio" name="q2" value="Tornado" id="q2c" /> <label for="q2c">Tornado</label>
+                </fieldset>
+
+                <!-- Q3 -->
+                <fieldset style="margin-bottom: 15px; border: 1px solid #0055a5; border-radius: 5px;">
+                    <legend style="color: #003366; font-weight: bold;">Question 3 : Sécurité API</legend>
+                    <p>Quel standard compact est utilisé pour l'authentification et l'échange sécurisé de jetons dans les microservices ?</p>
+                    <input type="radio" name="q3" value="JWT" id="q3a" /> <label for="q3a">JWT (JSON Web Token)</label><br />
+                    <input type="radio" name="q3" value="Cookies" id="q3b" /> <label for="q3b">Cookies de session simples</label><br />
+                    <input type="radio" name="q3" value="FTP" id="q3c" /> <label for="q3c">FTP Auth</label>
+                </fieldset>
+
+                <!-- Q4 -->
+                <fieldset style="margin-bottom: 15px; border: 1px solid #0055a5; border-radius: 5px;">
+                    <legend style="color: #003366; font-weight: bold;">Question 4 : Architecture Logicielle</legend>
+                    <p>Quel patron d'architecture sépare la logique métier, la présentation et la gestion des données ?</p>
+                    <input type="radio" name="q4" value="Monolithe" id="q4a" /> <label for="q4a">Monolithique</label><br />
+                    <input type="radio" name="q4" value="P2P" id="q4b" /> <label for="q4b">Peer-to-Peer</label><br />
+                    <input type="radio" name="q4" value="MVC" id="q4c" /> <label for="q4c">MVC (Modèle - Vue - Contrôleur)</label>
+                </fieldset>
+
+                <!-- Q5 -->
+                <fieldset style="margin-bottom: 15px; border: 1px solid #0055a5; border-radius: 5px;">
+                    <legend style="color: #003366; font-weight: bold;">Question 5 : Commutation Réseau</legend>
+                    <p>Quelle technologie permet d'isoler logiquement des réseaux locaux virtuels sur un même switch Ethernet ?</p>
+                    <input type="radio" name="q5" value="NAT" id="q5a" /> <label for="q5a">NAT</label><br />
+                    <input type="radio" name="q5" value="VLAN" id="q5b" /> <label for="q5b">VLAN</label><br />
+                    <input type="radio" name="q5" value="DHCP" id="q5c" /> <label for="q5c">DHCP</label>
+                </fieldset>
+
+                <!-- Q6 -->
+                <fieldset style="margin-bottom: 15px; border: 1px solid #0055a5; border-radius: 5px;">
+                    <legend style="color: #003366; font-weight: bold;">Question 6 : Protocole de Transport</legend>
+                    <p>Quel protocole garantit un contrôle de flux et une transmission fiable des paquets sans perte ?</p>
+                    <input type="radio" name="q6" value="TCP" id="q6a" /> <label for="q6a">TCP</label><br />
+                    <input type="radio" name="q6" value="UDP" id="q6b" /> <label for="q6b">UDP</label><br />
+                    <input type="radio" name="q6" value="ICMP" id="q6c" /> <label for="q6c">ICMP</label>
+                </fieldset>
+
+                <!-- Q7 -->
+                <fieldset style="margin-bottom: 15px; border: 1px solid #0055a5; border-radius: 5px;">
+                    <legend style="color: #003366; font-weight: bold;">Question 7 : Télécommunications</legend>
+                    <p>Que signifie l'acronyme QoS dans la gestion des réseaux d'opérateurs ?</p>
+                    <input type="radio" name="q7" value="QoS_Security" id="q7a" /> <label for="q7a">Quality of Security</label><br />
+                    <input type="radio" name="q7" value="QoS_Service" id="q7b" /> <label for="q7b">Qualité de Service (Quality of Service)</label><br />
+                    <input type="radio" name="q7" value="QoS_System" id="q7c" /> <label for="q7c">Quantity of System</label>
+                </fieldset>
+
+                <!-- Q8 -->
+                <fieldset style="margin-bottom: 15px; border: 1px solid #0055a5; border-radius: 5px;">
+                    <legend style="color: #003366; font-weight: bold;">Question 8 : Cybersécurité Sans-Fil</legend>
+                    <p>Quel protocole de sécurité est couramment utilisé pour chiffrer les liaisons Wi-Fi ?</p>
+                    <input type="radio" name="q8" value="WEP" id="q8a" /> <label for="q8a">WEP</label><br />
+                    <input type="radio" name="q8" value="HTTP" id="q8b" /> <label for="q8b">HTTP</label><br />
+                    <input type="radio" name="q8" value="WPA2" id="q8c" /> <label for="q8c">WPA2</label>
+                </fieldset>
+
+                <!-- Q9 -->
+                <fieldset style="margin-bottom: 15px; border: 1px solid #0055a5; border-radius: 5px;">
+                    <legend style="color: #003366; font-weight: bold;">Question 9 : Machine Learning</legend>
+                    <p>Quel type de modèle est adapté pour prédire une valeur continue (ex: prix d'un bien immobilier) ?</p>
+                    <input type="radio" name="q9" value="Regression" id="q9a" /> <label for="q9a">Régression</label><br />
+                    <input type="radio" name="q9" value="KMeans" id="q9b" /> <label for="q9b">Clustering K-Means</label><br />
+                    <input type="radio" name="q9" value="Classification" id="q9c" /> <label for="q9c">Classification binaire</label>
+                </fieldset>
+
+                <!-- Q10 -->
+                <fieldset style="margin-bottom: 15px; border: 1px solid #0055a5; border-radius: 5px;">
+                    <legend style="color: #003366; font-weight: bold;">Question 10 : Bases de Données</legend>
+                    <p>Quel SGBD relationnel open-source est reconnu pour sa grande fiabilité et le respect des normes SQL ?</p>
+                    <input type="radio" name="q10" value="MongoDB" id="q10a" /> <label for="q10a">MongoDB</label><br />
+                    <input type="radio" name="q10" value="PostgreSQL" id="q10b" /> <label for="q10b">PostgreSQL</label><br />
+                    <input type="radio" name="q10" value="Redis" id="q10c" /> <label for="q10c">Redis</label>
+                </fieldset>
+
+                <!-- Bouton de validation (Transmission directe this.form) -->
+                <p style="text-align: center; margin-top: 20px;">
+                    <input type="button" value="Valider et calculer ma note" onclick="calculerNote(this.form)" style="background-color: #0055a5; color: #ffffff; padding: 12px 25px; border: none; border-radius: 5px; font-weight: bold; font-size: 15px; cursor: pointer;" />
+                </p>
+
+            </form>
+
+            <!-- Zone dynamique d'affichage du résultat -->
+            <div id="zone-resultat"></div>
+
+        </article>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>Copyright 2026 - Réalisé par Mohamed Frikha - Tous droits réservés</p>
+        <p><a href="mailto:mohamed.frikha@iit.ens.tn">Me contacter par email</a></p>
+    </footer>
+
+</body>
+</html>
